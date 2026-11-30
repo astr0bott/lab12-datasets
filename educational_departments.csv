@@ -1,0 +1,21 @@
+Dept_ID,Department,School,Established_Year,Faculty_Count,Students_Enrolled,Annual_Budget_PKR_Million,Research_Papers_2025,Pass_Rate_Percent,Head_of_Department
+D101,Electrical Engineering,SEECS,2012,45,720,184.2,99,80.7,Dr. Ayesha Khan
+D102,Computer Science,SEECS,2006,15,255,52.2,127,91.1,Dr. Bilal Ahmed
+D103,Software Engineering,SEECS,2008,53,795,119.5,169,80.8,Dr. Sana Malik
+D104,Mechanical Engineering,SMME,1996,43,731,159.3,63,79.1,Dr. Usman Tariq
+D105,Civil Engineering,SCEE,1993,67,1005,254.0,96,90.9,Dr. Hina Raza
+D106,Chemical Engineering,SCME,1993,66,1650,253.6,25,93.6,Dr. Faisal Iqbal
+D107,Mathematics,SNS,1998,57,1140,191.7,118,96.0,Dr. Maryam Siddiqui
+D108,Physics,SNS,2004,22,484,166.6,148,83.9,Dr. Kamran Ali
+D109,Chemistry,SNS,1996,54,1080,372.8,23,88.5,Dr. Nadia Hussain
+D110,Business Administration,NBS,1993,47,1175,270.4,117,90.7,Dr. Omer Farooq
+D111,Economics,S3H,2010,45,855,194.0,17,90.2,Dr. Zainab Shah
+D112,Psychology,S3H,2016,20,300,84.8,101,95.9,Dr. Imran Qureshi
+D113,Architecture,SADA,2003,70,1610,458.5,39,82.8,Dr. Rabia Javed
+D114,Biotechnology,ASAB,2002,36,612,154.4,138,81.4,Dr. Hamza Butt
+D115,Environmental Sciences,IESE,2018,39,975,230.1,142,78.5,Dr. Fatima Noor
+D116,Artificial Intelligence,SEECS,1992,58,1044,237.7,165,79.9,Dr. Saad Mirza
+D117,Data Science,SEECS,1996,50,750,124.2,80,78.7,Dr. Amna Rehman
+D118,Industrial Design,SADA,2002,32,608,164.4,23,87.8,Dr. Talha Aslam
+D119,Accounting & Finance,NBS,2001,38,570,117.6,131,91.2,Dr. Mehwish Akram
+D120,English Literature,S3H,1998,69,1311,447.3,52,86.8,Dr. Junaid Baig

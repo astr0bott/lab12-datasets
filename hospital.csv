@@ -1,0 +1,101 @@
+Patient_ID,Name,Age,Gender,Blood_Group,Department,Diagnosis,Doctor,Admission_Date,Discharge_Date,Length_of_Stay_Days,Bill_Amount_PKR,Insurance,Outcome
+P1001,Sara Hussain,64,Female,O+,General Medicine,Typhoid,Dr. Waqas Haider,2025-04-04,2025-04-08,4,52000,Yes,Improved
+P1002,Ayesha Butt,23,Female,A+,General Medicine,Typhoid,Dr. Waqas Haider,2025-05-07,2025-05-17,10,290000,No,Improved
+P1003,Noor Butt,85,Female,AB-,Orthopedics,Back Pain,Dr. Saima Anwar,2025-09-15,2025-09-23,8,104000,No,Recovered
+P1004,Danish Iqbal,53,Male,O+,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-06-18,2025-07-02,14,224000,Yes,Improved
+P1005,Bilal Ahmed,21,Male,B-,Oncology,Breast Cancer,Dr. Shazia Karim,2025-03-09,2025-03-18,9,189000,No,Under Observation
+P1006,Iqra Hussain,51,Female,AB+,General Medicine,Diabetes,Dr. Waqas Haider,2025-01-21,2025-01-28,7,182000,No,Under Observation
+P1007,Ali Shah,67,Male,A+,Oncology,Breast Cancer,Dr. Shazia Karim,2025-10-16,2025-10-19,3,63000,Yes,Improved
+P1008,Maham Raza,13,Female,O+,Pediatrics,Dengue,Dr. Rubina Aziz,2025-02-20,2025-03-04,12,348000,No,Improved
+P1009,Hamza Hussain,45,Male,A-,Cardiology,Coronary Artery Disease,Dr. Asif Mehmood,2025-10-01,2025-10-11,10,190000,No,Recovered
+P1010,Hira Qureshi,36,Female,AB+,Neurology,Epilepsy,Dr. Tariq Nadeem,2025-02-16,2025-02-28,12,156000,Yes,Recovered
+P1011,Ahmed Hussain,74,Male,AB-,General Medicine,Diabetes,Dr. Waqas Haider,2025-09-06,2025-09-09,3,54000,Yes,Under Observation
+P1012,Usman Ahmed,64,Male,B-,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-07-07,2025-07-12,5,60000,No,Recovered
+P1013,Sara Iqbal,7,Female,A+,Pediatrics,Pneumonia,Dr. Rubina Aziz,2025-11-07,2025-11-16,9,189000,No,Recovered
+P1014,Amna Hussain,11,Female,O-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-01-27,2025-01-29,2,16000,No,Improved
+P1015,Noor Raza,57,Female,O+,Neurology,Epilepsy,Dr. Tariq Nadeem,2025-03-29,2025-04-01,3,27000,No,Improved
+P1016,Hira Ahmed,70,Female,B+,Neurology,Migraine,Dr. Tariq Nadeem,2025-11-18,2025-11-28,10,160000,Yes,Referred
+P1017,Laiba Qureshi,66,Female,AB+,General Medicine,Typhoid,Dr. Waqas Haider,2025-07-31,2025-08-07,7,161000,No,Under Observation
+P1018,Bilal Malik,39,Male,A+,Orthopedics,Back Pain,Dr. Saima Anwar,2025-04-16,2025-04-30,14,420000,No,Under Observation
+P1019,Usman Khan,35,Male,A+,Neurology,Migraine,Dr. Tariq Nadeem,2025-06-09,2025-06-23,14,182000,Yes,Recovered
+P1020,Hira Siddiqui,55,Female,A-,Oncology,Leukemia,Dr. Shazia Karim,2025-04-08,2025-04-11,3,87000,No,Recovered
+P1021,Hassan Ahmed,2,Male,O+,Pediatrics,Asthma,Dr. Rubina Aziz,2025-09-28,2025-09-29,1,19000,No,Referred
+P1022,Hassan Iqbal,21,Male,A-,General Medicine,Gastroenteritis,Dr. Waqas Haider,2025-05-23,2025-05-24,1,21000,No,Under Observation
+P1023,Ahmed Raza,27,Male,AB+,Neurology,Migraine,Dr. Tariq Nadeem,2025-03-08,2025-03-14,6,54000,Yes,Under Observation
+P1024,Ali Hussain,32,Male,AB-,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-10-17,2025-10-27,10,140000,No,Improved
+P1025,Omar Raza,11,Male,A-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-10-06,2025-10-20,14,378000,No,Under Observation
+P1026,Ayesha Iqbal,64,Female,O+,Oncology,Breast Cancer,Dr. Shazia Karim,2025-03-14,2025-03-19,5,70000,Yes,Recovered
+P1027,Hamza Butt,12,Male,AB+,Pediatrics,Asthma,Dr. Rubina Aziz,2025-06-24,2025-07-08,14,252000,Yes,Referred
+P1028,Omar Ahmed,64,Male,B+,Oncology,Lung Cancer,Dr. Shazia Karim,2025-02-02,2025-02-06,4,116000,No,Improved
+P1029,Ayesha Hussain,61,Female,B+,Neurology,Epilepsy,Dr. Tariq Nadeem,2025-08-03,2025-08-05,2,50000,Yes,Improved
+P1030,Hira Butt,53,Female,O-,General Medicine,Gastroenteritis,Dr. Waqas Haider,2025-07-13,2025-07-19,6,162000,No,Recovered
+P1031,Laiba Butt,69,Female,B+,General Medicine,Typhoid,Dr. Waqas Haider,2025-04-15,2025-04-21,6,108000,No,Under Observation
+P1032,Omar Siddiqui,68,Male,A-,Oncology,Leukemia,Dr. Shazia Karim,2025-01-22,2025-01-31,9,117000,No,Under Observation
+P1033,Saad Raza,57,Male,A-,Oncology,Lung Cancer,Dr. Shazia Karim,2025-03-29,2025-04-11,13,195000,Yes,Recovered
+P1034,Fahad Shah,33,Male,O+,Oncology,Leukemia,Dr. Shazia Karim,2025-11-23,2025-11-27,4,48000,No,Recovered
+P1035,Usman Raza,7,Male,O-,Pediatrics,Asthma,Dr. Rubina Aziz,2025-07-04,2025-07-09,5,100000,No,Recovered
+P1036,Hira Iqbal,55,Female,AB+,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-07-19,2025-07-30,11,198000,Yes,Recovered
+P1037,Ahmed Iqbal,14,Male,O+,Pediatrics,Pneumonia,Dr. Rubina Aziz,2025-01-27,2025-01-30,3,39000,Yes,Recovered
+P1038,Hira Hussain,66,Female,B-,General Medicine,Diabetes,Dr. Waqas Haider,2025-09-20,2025-09-28,8,120000,No,Referred
+P1039,Usman Shah,85,Male,A-,Neurology,Migraine,Dr. Tariq Nadeem,2025-07-07,2025-07-20,13,208000,Yes,Recovered
+P1040,Danish Shah,2,Male,AB+,Pediatrics,Asthma,Dr. Rubina Aziz,2025-09-08,2025-09-18,10,80000,No,Recovered
+P1041,Danish Iqbal,2,Male,A+,Pediatrics,Dengue,Dr. Rubina Aziz,2025-02-09,2025-02-18,9,171000,No,Referred
+P1042,Laiba Qureshi,60,Female,B-,Cardiology,Coronary Artery Disease,Dr. Asif Mehmood,2025-02-07,2025-02-16,9,189000,No,Improved
+P1043,Ahmed Qureshi,68,Male,O+,Oncology,Leukemia,Dr. Shazia Karim,2025-09-26,2025-09-28,2,20000,Yes,Referred
+P1044,Hassan Shah,36,Male,B+,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-02-02,2025-02-12,10,190000,Yes,Referred
+P1045,Fahad Iqbal,36,Male,B+,Cardiology,Coronary Artery Disease,Dr. Asif Mehmood,2025-05-25,2025-06-02,8,64000,No,Recovered
+P1046,Laiba Butt,4,Female,O+,Pediatrics,Pneumonia,Dr. Rubina Aziz,2025-03-28,2025-03-29,1,27000,No,Recovered
+P1047,Hira Siddiqui,59,Female,O+,Neurology,Stroke,Dr. Tariq Nadeem,2025-01-21,2025-01-31,10,250000,No,Recovered
+P1048,Amna Raza,58,Female,A-,Cardiology,Hypertension,Dr. Asif Mehmood,2025-05-03,2025-05-18,15,405000,Yes,Improved
+P1049,Ahmed Ahmed,61,Male,O-,Oncology,Leukemia,Dr. Shazia Karim,2025-05-18,2025-05-31,13,234000,Yes,Improved
+P1050,Sara Hussain,79,Female,A-,Neurology,Stroke,Dr. Tariq Nadeem,2025-04-15,2025-04-29,14,322000,No,Referred
+P1051,Saad Siddiqui,83,Male,O-,Orthopedics,Fracture,Dr. Saima Anwar,2025-04-14,2025-04-25,11,319000,Yes,Improved
+P1052,Saad Shah,85,Male,B-,Orthopedics,Back Pain,Dr. Saima Anwar,2025-08-30,2025-09-11,12,252000,Yes,Recovered
+P1053,Saad Siddiqui,27,Male,AB+,General Medicine,Gastroenteritis,Dr. Waqas Haider,2025-06-17,2025-06-25,8,160000,Yes,Recovered
+P1054,Fatima Siddiqui,40,Female,O-,General Medicine,Gastroenteritis,Dr. Waqas Haider,2025-10-23,2025-10-26,3,78000,Yes,Recovered
+P1055,Hassan Shah,12,Male,AB-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-09-06,2025-09-18,12,360000,Yes,Recovered
+P1056,Bilal Siddiqui,13,Male,O+,Pediatrics,Asthma,Dr. Rubina Aziz,2025-03-16,2025-03-31,15,150000,No,Recovered
+P1057,Ahmed Iqbal,21,Male,B-,Neurology,Stroke,Dr. Tariq Nadeem,2025-08-07,2025-08-17,10,210000,Yes,Improved
+P1058,Amna Shah,20,Female,O+,Oncology,Lung Cancer,Dr. Shazia Karim,2025-01-05,2025-01-07,2,28000,Yes,Recovered
+P1059,Hira Malik,29,Female,AB+,Oncology,Breast Cancer,Dr. Shazia Karim,2025-09-19,2025-09-22,3,54000,Yes,Recovered
+P1060,Maham Qureshi,19,Female,O-,Cardiology,Hypertension,Dr. Asif Mehmood,2025-05-17,2025-05-30,13,377000,Yes,Recovered
+P1061,Iqra Butt,30,Female,O-,Oncology,Breast Cancer,Dr. Shazia Karim,2025-08-12,2025-08-26,14,154000,No,Recovered
+P1062,Noor Iqbal,59,Female,A+,Oncology,Breast Cancer,Dr. Shazia Karim,2025-05-12,2025-05-25,13,130000,No,Recovered
+P1063,Amna Ahmed,74,Female,A-,Orthopedics,Fracture,Dr. Saima Anwar,2025-09-13,2025-09-24,11,143000,No,Recovered
+P1064,Hira Raza,75,Female,A+,Oncology,Breast Cancer,Dr. Shazia Karim,2025-06-09,2025-06-18,9,162000,No,Recovered
+P1065,Fatima Ahmed,40,Female,A-,Neurology,Stroke,Dr. Tariq Nadeem,2025-03-11,2025-03-24,13,234000,No,Recovered
+P1066,Hira Butt,5,Female,A+,Pediatrics,Pneumonia,Dr. Rubina Aziz,2025-07-01,2025-07-03,2,36000,No,Recovered
+P1067,Usman Hussain,25,Male,B-,Orthopedics,Arthritis,Dr. Saima Anwar,2025-08-01,2025-08-04,3,33000,Yes,Under Observation
+P1068,Maham Siddiqui,36,Female,O-,Oncology,Breast Cancer,Dr. Shazia Karim,2025-01-12,2025-01-25,13,169000,No,Improved
+P1069,Noor Shah,28,Female,B+,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-10-14,2025-10-20,6,138000,No,Recovered
+P1070,Ayesha Khan,37,Female,AB-,Orthopedics,Fracture,Dr. Saima Anwar,2025-06-06,2025-06-14,8,72000,Yes,Improved
+P1071,Amna Ahmed,19,Female,A-,Oncology,Leukemia,Dr. Shazia Karim,2025-06-09,2025-06-12,3,33000,Yes,Recovered
+P1072,Iqra Hussain,30,Female,AB-,Oncology,Leukemia,Dr. Shazia Karim,2025-01-31,2025-02-08,8,168000,Yes,Improved
+P1073,Fahad Khan,3,Male,O-,Pediatrics,Pneumonia,Dr. Rubina Aziz,2025-11-18,2025-11-22,4,60000,No,Recovered
+P1074,Zara Hussain,27,Female,B+,General Medicine,Typhoid,Dr. Waqas Haider,2025-04-17,2025-04-20,3,75000,No,Referred
+P1075,Zara Butt,70,Female,O-,General Medicine,Gastroenteritis,Dr. Waqas Haider,2025-08-12,2025-08-15,3,39000,No,Under Observation
+P1076,Laiba Qureshi,31,Female,O+,Cardiology,Coronary Artery Disease,Dr. Asif Mehmood,2025-05-07,2025-05-20,13,234000,No,Recovered
+P1077,Danish Malik,18,Male,B+,Cardiology,Hypertension,Dr. Asif Mehmood,2025-03-04,2025-03-15,11,275000,Yes,Recovered
+P1078,Laiba Khan,73,Female,AB+,Cardiology,Hypertension,Dr. Asif Mehmood,2025-07-16,2025-07-24,8,104000,No,Recovered
+P1079,Amna Qureshi,2,Female,B-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-05-18,2025-05-29,11,220000,Yes,Recovered
+P1080,Noor Hussain,38,Female,B-,Cardiology,Hypertension,Dr. Asif Mehmood,2025-04-17,2025-04-29,12,336000,Yes,Recovered
+P1081,Hamza Butt,36,Male,AB+,Cardiology,Arrhythmia,Dr. Asif Mehmood,2025-08-10,2025-08-23,13,325000,No,Improved
+P1082,Bilal Iqbal,1,Male,A-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-04-24,2025-04-27,3,54000,No,Recovered
+P1083,Laiba Shah,82,Female,A+,Orthopedics,Arthritis,Dr. Saima Anwar,2025-08-04,2025-08-14,10,80000,No,Recovered
+P1084,Saad Hussain,23,Male,A+,Orthopedics,Back Pain,Dr. Saima Anwar,2025-01-06,2025-01-16,10,190000,Yes,Improved
+P1085,Laiba Hussain,40,Female,B+,Cardiology,Hypertension,Dr. Asif Mehmood,2025-05-23,2025-06-02,10,230000,No,Under Observation
+P1086,Saad Butt,22,Male,AB+,General Medicine,Diabetes,Dr. Waqas Haider,2025-02-23,2025-03-09,14,364000,No,Referred
+P1087,Hira Iqbal,58,Female,AB+,Oncology,Leukemia,Dr. Shazia Karim,2025-03-01,2025-03-05,4,112000,Yes,Recovered
+P1088,Hassan Hussain,26,Male,A-,Orthopedics,Arthritis,Dr. Saima Anwar,2025-04-07,2025-04-19,12,132000,Yes,Recovered
+P1089,Sara Butt,9,Female,B-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-03-14,2025-03-25,11,231000,Yes,Improved
+P1090,Hira Iqbal,49,Female,AB-,Orthopedics,Fracture,Dr. Saima Anwar,2025-05-16,2025-05-21,5,80000,Yes,Referred
+P1091,Sara Raza,43,Female,A+,General Medicine,Diabetes,Dr. Waqas Haider,2025-09-23,2025-10-05,12,312000,Yes,Recovered
+P1092,Laiba Hussain,65,Female,O+,Orthopedics,Back Pain,Dr. Saima Anwar,2025-08-31,2025-09-12,12,144000,No,Improved
+P1093,Maham Butt,7,Female,AB-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-09-07,2025-09-17,10,170000,No,Improved
+P1094,Fahad Qureshi,19,Male,A+,General Medicine,Typhoid,Dr. Waqas Haider,2025-08-26,2025-08-29,3,75000,Yes,Recovered
+P1095,Laiba Butt,64,Female,AB+,General Medicine,Diabetes,Dr. Waqas Haider,2025-03-24,2025-03-27,3,36000,No,Improved
+P1096,Fatima Raza,83,Female,AB-,Neurology,Epilepsy,Dr. Tariq Nadeem,2025-07-28,2025-07-29,1,11000,Yes,Referred
+P1097,Saad Butt,8,Male,A-,Pediatrics,Dengue,Dr. Rubina Aziz,2025-05-24,2025-06-08,15,405000,No,Improved
+P1098,Noor Siddiqui,75,Female,B+,Orthopedics,Arthritis,Dr. Saima Anwar,2025-03-03,2025-03-10,7,161000,No,Improved
+P1099,Sara Siddiqui,4,Female,O+,Pediatrics,Dengue,Dr. Rubina Aziz,2025-05-04,2025-05-19,15,405000,No,Improved
+P1100,Hamza Ahmed,83,Male,A+,Neurology,Stroke,Dr. Tariq Nadeem,2025-03-04,2025-03-17,13,182000,Yes,Recovered
